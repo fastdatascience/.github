@@ -12,11 +12,11 @@
 
 # Fast Data Science
 
-Fast Data Science Ltd is a consulting company offering data science and natural language processing services.
+Fast Data Science Ltd is a London-based independent consultancy offering [AI consulting](https://fastdatascience.com/data-science-consulting/ai-consultant/), [NLP consulting](https://fastdatascience.com/natural-language-processing/nlp-consultant/), and [data science consulting](https://fastdatascience.com/data-science-consulting/data-science-consultant/).
 
-We provide [Data Science and Data Strategy consulting](https://fastdatascience.com/data-science-consulting/ai-consultant/), specialising in text, images, unstructured data, healthcare, pharmaceuticals.
+We help organisations with [AI strategy](https://fastdatascience.com/ai-for-business/ai-strategy-consulting/), unstructured text and document pipelines, machine learning, and generative AI — with a focus on healthcare, pharmaceuticals, legal, insurance, and the public sector.
 
-Read more [on our website](https://fastdatascience.com/) or [on our Github Pages](https://fastdatascience.github.io/).
+Read more [on our website](https://fastdatascience.com/), browse our [open-source NLP tools](https://fastdatascience.com/natural-language-processing/open-source-nlp/), or explore [our GitHub Pages](https://fastdatascience.github.io/).
 
 # Open source projects (MIT licence)
 
@@ -28,11 +28,13 @@ Read more [on our website](https://fastdatascience.com/) or [on our Github Pages
 
 * [Localspelling (Github repo)](https://github.com/fastdatascience/localspelling) - a library for localising spelling between US and UK variants - install from the command line with `pip install localspelling`
 
-* [country_named_entity_recognition (Github repo)](https://github.com/fastdatascience/country_named_entity_recognition) - a lightweight Python library for recognising country names in unstructured text and returning Pycountry objects `pip install country_named_entity_recognition`
+* [country_named_entity_recognition (Github repo)](https://github.com/fastdatascience/country_named_entity_recognition) - a lightweight Python library for recognising country names in unstructured text and returning Pycountry objects - `pip install country-named-entity-recognition`. [Read documentation](https://fastdatascience.com/natural-language-processing/country-named-entity-recognition/).
 
-* [drug_named_entity_recognition (Github repo)](https://github.com/fastdatascience/drug_named_entity_recognition) - a lightweight Python library for recognising drug names in unstructured text `pip install drug-named-entity-recognition`
+* [drug_named_entity_recognition (Github repo)](https://github.com/fastdatascience/drug_named_entity_recognition) - a lightweight Python library for recognising drug names in unstructured text - `pip install drug-named-entity-recognition`. [Read documentation](https://fastdatascience.com/ai-in-pharma/drug-named-entity-recognition-python-library/).
 
-* [Fast Stylometry (Github repo)](https://github.com/fastdatascience/faststylometry) - a Python library for forensic stylometry.  `pip install faststylometry`. [Read tutorial](https://fastdatascience.com/fast-stylometry-python-library/).
+* [medical_named_entity_recognition (Github repo)](https://github.com/fastdatascience/medical_named_entity_recognition) - a lightweight Python library for recognising diseases and medical conditions in unstructured text - `pip install medical-named-entity-recognition`. [Read documentation](https://fastdatascience.com/ai-in-pharma/medical-named-entity-recognition-python-library/).
+
+* [Fast Stylometry (Github repo)](https://github.com/fastdatascience/faststylometry) - a Python library for forensic stylometry - `pip install faststylometry`. [Read tutorial](https://fastdatascience.com/natural-language-processing/fast-stylometry-python-library/).
 
 # Blog
 
